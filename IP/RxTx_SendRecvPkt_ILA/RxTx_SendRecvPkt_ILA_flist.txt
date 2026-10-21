@@ -1,0 +1,19 @@
+# Output products list for <RxTx_SendRecvPkt_ILA>
+RxTx_SendRecvPkt_ILA.asy
+RxTx_SendRecvPkt_ILA.cdc
+RxTx_SendRecvPkt_ILA.constraints\RxTx_SendRecvPkt_ILA.ucf
+RxTx_SendRecvPkt_ILA.constraints\RxTx_SendRecvPkt_ILA.xdc
+RxTx_SendRecvPkt_ILA.gise
+RxTx_SendRecvPkt_ILA.ncf
+RxTx_SendRecvPkt_ILA.ngc
+RxTx_SendRecvPkt_ILA.sym
+RxTx_SendRecvPkt_ILA.ucf
+RxTx_SendRecvPkt_ILA.vhd
+RxTx_SendRecvPkt_ILA.vho
+RxTx_SendRecvPkt_ILA.xco
+RxTx_SendRecvPkt_ILA.xdc
+RxTx_SendRecvPkt_ILA.xise
+RxTx_SendRecvPkt_ILA_flist.txt
+RxTx_SendRecvPkt_ILA_readme.txt
+RxTx_SendRecvPkt_ILA_xmdf.tcl
+_xmsgs\pn_parser.xmsgs

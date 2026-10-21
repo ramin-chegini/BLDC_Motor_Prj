@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/BL/BLDC_Motor_HDL/BLDC_Motor/RS232_SendRecvPkt_tb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="attributes" />
+            <top_module name="numeric_std" />
+            <top_module name="rs232_sendrecvpkt_tb" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_misc" />
+            <top_module name="std_logic_unsigned" />
+            <top_module name="textio" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/rst" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/start_send_cmd" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">start_send_cmd</obj_property>
+      <obj_property name="ObjectShortName">start_send_cmd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/send_cmd_done" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">send_cmd_done</obj_property>
+      <obj_property name="ObjectShortName">send_cmd_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/tx_data" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">tx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_data[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/tx" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/rx" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/rx_busy" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rx_busy</obj_property>
+      <obj_property name="ObjectShortName">rx_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/rx_error" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rx_error</obj_property>
+      <obj_property name="ObjectShortName">rx_error</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/rx_data" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/recdatapkt_done" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">recdatapkt_done</obj_property>
+      <obj_property name="ObjectShortName">recdatapkt_done</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/module_state_rec" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">module_state_rec</obj_property>
+      <obj_property name="ObjectShortName">module_state_rec</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/rx_index" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">rx_index</obj_property>
+      <obj_property name="ObjectShortName">rx_index</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/header_byte" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">header_byte[7:0]</obj_property>
+      <obj_property name="ObjectShortName">header_byte[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/rs232_sendrecvpkt_tb/uut/module_state_tx" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">module_state_tx</obj_property>
+      <obj_property name="ObjectShortName">module_state_tx</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/BLDC_Motor_HDL/BLDC_Motor/PWM_Generator_tb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="attributes" />
+            <top_module name="pwm_generator_tb" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_misc" />
+            <top_module name="std_logic_unsigned" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="/pwm_generator_tb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_generator_tb/rst" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_generator_tb/uut/mode_d" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">mode_d[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mode_d[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_generator_tb/pri" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">pri[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pri[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_generator_tb/dutycycle" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">dutycycle[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dutycycle[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pwm_generator_tb/pwm_out" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pwm_out</obj_property>
+      <obj_property name="ObjectShortName">pwm_out</obj_property>
+   </wvobject>
+</wave_config>

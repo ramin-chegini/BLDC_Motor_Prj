@@ -1,0 +1,18 @@
+# Output products list for <RxTx_SendRecvPkt_VIO>
+RxTx_SendRecvPkt_VIO.asy
+RxTx_SendRecvPkt_VIO.cdc
+RxTx_SendRecvPkt_VIO.constraints\RxTx_SendRecvPkt_VIO.ucf
+RxTx_SendRecvPkt_VIO.constraints\RxTx_SendRecvPkt_VIO.xdc
+RxTx_SendRecvPkt_VIO.gise
+RxTx_SendRecvPkt_VIO.ngc
+RxTx_SendRecvPkt_VIO.sym
+RxTx_SendRecvPkt_VIO.ucf
+RxTx_SendRecvPkt_VIO.vhd
+RxTx_SendRecvPkt_VIO.vho
+RxTx_SendRecvPkt_VIO.xco
+RxTx_SendRecvPkt_VIO.xdc
+RxTx_SendRecvPkt_VIO.xise
+RxTx_SendRecvPkt_VIO_flist.txt
+RxTx_SendRecvPkt_VIO_readme.txt
+RxTx_SendRecvPkt_VIO_xmdf.tcl
+_xmsgs\pn_parser.xmsgs

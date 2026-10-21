@@ -1,0 +1,26 @@
+# Local tools and review artifacts used to read the scanned protocol.
+*.pdf
+/.work-tools/
+/.pdf-tools/
+/.review-work/
+/.protocol-page-*.jpg
+
+# ISE implementation results and local UI state. Keep source project inputs.
+/Prj/*
+!/Prj/BLDC_Motor.xise
+!/Prj/BLDC_HDL_TopM.ucf
+!/Prj/BLDC_HDL_TopM.prj
+!/Prj/DCM_CLK_40MHz.vhd
+!/Prj/DCM_CLK_40MHz_arwz.ucf
+
+# CoreGen intermediate state; preserve supplied IP netlists and core settings.
+/IP/**/_xmsgs/
+/IP/**/tmp/
+/IP/**/*.gise
+/IP/**/*.log
+
+# Editor and Python temporary files.
+__pycache__/
+*.pyc
+*.swp
+*~

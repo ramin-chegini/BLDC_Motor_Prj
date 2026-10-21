@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/BL/BLDC_Motor_HDL/BLDC_Motor/AD7606_DataSampling_tb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="ad7606_datasampling_tb" />
+            <top_module name="attributes" />
+            <top_module name="numeric_std" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_misc" />
+            <top_module name="std_logic_unsigned" />
+            <top_module name="textio" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="14" />
+   <wave_markers>
+      <marker time="6160568880000" label="" />
+      <marker time="4234178435000" label="" />
+   </wave_markers>
+   <wvobject fp_name="/ad7606_datasampling_tb/clk_100mhz" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk_100mhz</obj_property>
+      <obj_property name="ObjectShortName">clk_100mhz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/rst" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_reset" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_reset</obj_property>
+      <obj_property name="ObjectShortName">ad_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_convst_a" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_convst_a</obj_property>
+      <obj_property name="ObjectShortName">ad_convst_a</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_convst_b" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_convst_b</obj_property>
+      <obj_property name="ObjectShortName">ad_convst_b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_busy" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_busy</obj_property>
+      <obj_property name="ObjectShortName">ad_busy</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_cs" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_cs</obj_property>
+      <obj_property name="ObjectShortName">ad_cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_rd_sclk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_rd_sclk</obj_property>
+      <obj_property name="ObjectShortName">ad_rd_sclk</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffff00</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/ad_frstdata" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_frstdata</obj_property>
+      <obj_property name="ObjectShortName">ad_frstdata</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/module_state_tb" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">module_state_tb</obj_property>
+      <obj_property name="ObjectShortName">module_state_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/uut/module_state" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">module_state</obj_property>
+      <obj_property name="ObjectShortName">module_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/adc_db" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">adc_db[15:0]</obj_property>
+      <obj_property name="ObjectShortName">adc_db[15:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_chidx" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_chidx</obj_property>
+      <obj_property name="ObjectShortName">ad_chidx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_databuff" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">ad_databuff[0:3]</obj_property>
+      <obj_property name="ObjectShortName">ad_databuff[0:3]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_databuff[0]" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">[0]</obj_property>
+         <obj_property name="ObjectShortName">ad_databuff[0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_databuff[1]" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">[1]</obj_property>
+         <obj_property name="ObjectShortName">ad_databuff[1]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_databuff[2]" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">[2]</obj_property>
+         <obj_property name="ObjectShortName">ad_databuff[2]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/ad7606_datasampling_tb/uut/ad_databuff[3]" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">[3]</obj_property>
+         <obj_property name="ObjectShortName">ad_databuff[3]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

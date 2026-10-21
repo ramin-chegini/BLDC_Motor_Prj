@@ -1,0 +1,17 @@
+# Output products list for <BLDC_3Phase_SpeedCtrl_VIO>
+BLDC_3Phase_SpeedCtrl_VIO.asy
+BLDC_3Phase_SpeedCtrl_VIO.cdc
+BLDC_3Phase_SpeedCtrl_VIO.constraints\BLDC_3Phase_SpeedCtrl_VIO.ucf
+BLDC_3Phase_SpeedCtrl_VIO.constraints\BLDC_3Phase_SpeedCtrl_VIO.xdc
+BLDC_3Phase_SpeedCtrl_VIO.gise
+BLDC_3Phase_SpeedCtrl_VIO.ngc
+BLDC_3Phase_SpeedCtrl_VIO.sym
+BLDC_3Phase_SpeedCtrl_VIO.ucf
+BLDC_3Phase_SpeedCtrl_VIO.vhd
+BLDC_3Phase_SpeedCtrl_VIO.vho
+BLDC_3Phase_SpeedCtrl_VIO.xco
+BLDC_3Phase_SpeedCtrl_VIO.xdc
+BLDC_3Phase_SpeedCtrl_VIO.xise
+BLDC_3Phase_SpeedCtrl_VIO_flist.txt
+BLDC_3Phase_SpeedCtrl_VIO_readme.txt
+BLDC_3Phase_SpeedCtrl_VIO_xmdf.tcl

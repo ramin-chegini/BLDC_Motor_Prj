@@ -1,0 +1,16 @@
+# Output products list for <BLDC_3Phase_SpeedCtrl_ICON>
+BLDC_3Phase_SpeedCtrl_ICON.asy
+BLDC_3Phase_SpeedCtrl_ICON.constraints\BLDC_3Phase_SpeedCtrl_ICON.ucf
+BLDC_3Phase_SpeedCtrl_ICON.constraints\BLDC_3Phase_SpeedCtrl_ICON.xdc
+BLDC_3Phase_SpeedCtrl_ICON.gise
+BLDC_3Phase_SpeedCtrl_ICON.ngc
+BLDC_3Phase_SpeedCtrl_ICON.sym
+BLDC_3Phase_SpeedCtrl_ICON.ucf
+BLDC_3Phase_SpeedCtrl_ICON.vhd
+BLDC_3Phase_SpeedCtrl_ICON.vho
+BLDC_3Phase_SpeedCtrl_ICON.xco
+BLDC_3Phase_SpeedCtrl_ICON.xdc
+BLDC_3Phase_SpeedCtrl_ICON.xise
+BLDC_3Phase_SpeedCtrl_ICON_flist.txt
+BLDC_3Phase_SpeedCtrl_ICON_readme.txt
+BLDC_3Phase_SpeedCtrl_ICON_xmdf.tcl

@@ -1,0 +1,2 @@
+# Output products list for <DCM_CLK_40MHz>
+DCM_CLK_40MHz_flist.txt
